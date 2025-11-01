@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elvas Kipkoech - CV</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f9f9f9;
+        }
+        .cv-container {
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #00ff88;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .name {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .title {
+            font-size: 1.2em;
+            color: #666;
+            margin-bottom: 10px;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            font-size: 0.9em;
+            color: #666;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .section-title {
+            font-size: 1.4em;
+            color: #00ff88;
+            border-bottom: 2px solid #00ff88;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .experience-item, .education-item {
+            margin-bottom: 20px;
+        }
+        .job-title {
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .company {
+            color: #666;
+            font-style: italic;
+        }
+        .date {
+            color: #999;
+            font-size: 0.9em;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+        }
+        .skill-item {
+            background: #f0f0f0;
+            padding: 8px 12px;
+            border-radius: 20px;
+            text-align: center;
+            font-size: 0.9em;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .project-item {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .project-title {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .project-tech {
+            font-size: 0.9em;
+            color: #666;
+        }
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .cv-container {
+                box-shadow: none;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <header class="header">
+            <h1 class="name">Elvas Kipkoech</h1>
+            <p class="title">Full Stack Developer</p>
+            <div class="contact-info">
+                <span>📧 elvasrotichkipkoech@gmail.com</span>
+                <span>📱 +254 727 601 402</span>
+                <span>📍 Nairobi, Kenya</span>
+                <span>🔗 linkedin.com/in/elvasrotich</span>
+            </div>
+        </header>
+
+        <section class="section">
+            <h2 class="section-title">Professional Summary</h2>
+            <p>Passionate Full Stack Developer with 5+ years of experience creating innovative web applications. Expertise in modern JavaScript frameworks, backend technologies, and cloud solutions. Committed to delivering high-quality, user-centric solutions that drive business success.</p>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Experience</h2>
+
+            <div class="experience-item">
+                <h3 class="job-title">Senior Full Stack Developer</h3>
+                <p class="company">Tech Solutions Inc. | Nairobi, Kenya</p>
+                <p class="date">2022 - Present</p>
+                <ul>
+                    <li>Led development of 15+ web applications using React, Node.js, and MongoDB</li>
+                    <li>Implemented CI/CD pipelines reducing deployment time by 60%</li>
+                    <li>Mentored junior developers and conducted code reviews</li>
+                    <li>Collaborated with cross-functional teams to deliver projects on time</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h3 class="job-title">Full Stack Developer</h3>
+                <p class="company">Digital Innovations Ltd. | Nairobi, Kenya</p>
+                <p class="date">2020 - 2022</p>
+                <ul>
+                    <li>Developed responsive web applications using Vue.js and Django</li>
+                    <li>Integrated third-party APIs and payment gateways</li>
+                    <li>Optimized database queries improving performance by 40%</li>
+                    <li>Participated in agile development processes</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h3 class="job-title">Junior Web Developer</h3>
+                <p class="company">WebCraft Studios | Nairobi, Kenya</p>
+                <p class="date">2019 - 2020</p>
+                <ul>
+                    <li>Built dynamic websites using HTML, CSS, JavaScript, and PHP</li>
+                    <li>Assisted in maintaining and updating existing client websites</li>
+                    <li>Learned version control with Git and collaborative development</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Education</h2>
+
+            <div class="education-item">
+                <h3 class="job-title">Bachelor of Science in Computer Science</h3>
+                <p class="company">University of Nairobi | Nairobi, Kenya</p>
+                <p class="date">2015 - 2019</p>
+                <p>First Class Honours - GPA: 3.8/4.0</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">React</div>
+                <div class="skill-item">Node.js</div>
+                <div class="skill-item">Python</div>
+                <div class="skill-item">Django</div>
+                <div class="skill-item">MongoDB</div>
+                <div class="skill-item">PostgreSQL</div>
+                <div class="skill-item">Git</div>
+                <div class="skill-item">Docker</div>
+                <div class="skill-item">AWS</div>
+                <div class="skill-item">REST APIs</div>
+                <div class="skill-item">HTML5/CSS3</div>
+                <div class="skill-item">TypeScript</div>
+                <div class="skill-item">Vue.js</div>
+                <div class="skill-item">Express.js</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-item">
+                    <h4 class="project-title">E-Commerce Platform</h4>
+                    <p>Full-stack e-commerce solution with payment integration, admin dashboard, and inventory management.</p>
+                    <p class="project-tech">React, Node.js, MongoDB, Stripe API</p>
+                </div>
+
+                <div class="project-item">
+                    <h4 class="project-title">Task Management App</h4>
+                    <p>Collaborative task management tool with real-time updates and team collaboration features.</p>
+                    <p class="project-tech">Vue.js, Firebase, Tailwind CSS</p>
+                </div>
+
+                <div class="project-item">
+                    <h4 class="project-title">Weather Dashboard</h4>
+                    <p>Real-time weather application with location-based forecasts and beautiful UI.</p>
+                    <p class="project-tech">JavaScript, OpenWeather API, CSS3</p>
+                </div>
+
+                <div class="project-item">
+                    <h4 class="project-title">Portfolio CMS</h4>
+                    <p>Content management system for creative professionals to showcase their work.</p>
+                    <p class="project-tech">Python, Django, PostgreSQL</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Certifications</h2>
+            <ul>
+                <li>AWS Certified Developer - Associate (2023)</li>
+                <li>Google Cloud Professional Cloud Architect (2022)</li>
+                <li>Certified Scrum Master (2021)</li>
+                <li>Microsoft Certified: Azure Fundamentals (2020)</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Languages</h2>
+            <ul>
+                <li>English - Fluent</li>
+                <li>Swahili - Native</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
